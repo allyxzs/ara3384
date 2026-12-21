@@ -1,0 +1,10 @@
+name: ara3384
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Puzzles & Logic Study Coach — plans a friendly study routine for logic puzzles: sessions, exercises, review and streak goal (ARA 3384, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3384:
+    main: src/main.cr
